@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit userName</title>
+</head>
+<body>
+  <h2>you about to edit this user : <%= user.email %> </h2>
+  <form method="post"  action="/user/<%= user.id %>?_method=PATCH">
+    <textarea name="username"><%= user.username %></textarea>
+    <input type="password" placeholder="enter your password"  name="password">
+    <button>Edit</button>
+  </form>
+  <hr>
+  <hr>
+  <form method="POST" action="/user/<%= user.id %>?_method=DELETE">
+    <input type="email" name="email" placeholder="email">
+    <input type="password" name="password" placeholder="password">
+  <button type="submit">Delete</button>
+  </form>
+
+</body>
+</html>

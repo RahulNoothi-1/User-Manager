@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+table , th , tr , td{
+    border: 2px solid white;
+}
+
+.add button{
+    margin: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}

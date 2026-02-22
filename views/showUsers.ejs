@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>show users</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>SI.NO</th>
+            <th>Id</th>
+            <th>Email</th>
+            <th>userName</th>
+            <th>Edit</th>
+        </tr>
+           <%let n = 0; %>
+         <% for(user of users){ %>
+            <tr>
+                <td><%= n++%></td>
+             <td><%= user.id %></td>
+            <td><%= user.email %></td>
+            <td><%= user.username %></td>
+            <td>
+                <form method="get" action="/user/<%= user.id %>/edit">
+                <button>Edit username</button>
+                </form>
+            </td>
+             <% } %>
+    </table>
+    <div class="add">
+     <form method="GET" action="/user/new">
+    <button>Add</button>
+    </form>
+    </div>
+</body>
+</html>
